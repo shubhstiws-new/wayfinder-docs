@@ -4,6 +4,20 @@ All notable changes to **wayfinder-docs** are documented here following Semantic
 
 ---
 
+## [1.2.0] — 2026-12-26
+
+### Features
+- **Passing & Shared-Track Train Reassurance (Rule 8):** Explicitly normalizes and consoles readers when express, non-stop, or other services (e.g., Skyliner or airport express trains) roll past or share the same track/platform — reducing platform anxiety and preventing accidental boarding.
+- **Same-Direction Dual-Platform Exception Callout (Rule 9):** Explicitly flags terminus and airport stations (e.g., Narita T1 Tracks 2 & 3, SFO BART) where **both sides of an island platform depart in the same direction**, counteracting the common assumption that opposite platform sides mean opposite directions.
+
+### Improvements
+- **Pre-Delivery Accessibility Checklist:** Added dedicated QA checks in [`references/design-system.md`](./references/design-system.md) for passing/shared-track reassurance and same-direction dual-platform notices.
+
+### Fixes
+- Addressed two real-world platform disorientation triggers observed during live transit use: non-stopping express trains appearing on the same track and alternating same-direction departures across dual terminus tracks.
+
+---
+
 ## [1.1.0] — 2026-12-26
 
 ### Features

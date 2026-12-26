@@ -129,6 +129,13 @@ Always embed crisp inline SVGs (`class="ico"`, `width: 1.05em; height: 1.05em; v
       final destination in English + local script + **station code** (legible
       even when in-car LCDs cycle languages) and flags short-turn trains on the
       same platform.
+- [ ] **Passing/shared-track reassurance:** If express, non-stop, or other
+      services pass through or share the same track, include a calm 1-line note
+      normalizing it so the reader does not panic.
+- [ ] **Same-direction dual-platform callout:** At terminus/airport stations
+      where both platform sides depart in the same direction (e.g., Narita T1
+      Tracks 2 & 3, SFO BART), explicitly state this exception to prevent
+      directional disorientation.
 - [ ] **Real-world photo accuracy:** Every photo visually inspected; zero
       mismatched stock images or blocked signs.
 - [ ] **Zero overflow:** `render_wayfinder.py --check-overflow` passes cleanly.

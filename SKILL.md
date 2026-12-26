@@ -51,6 +51,19 @@ page** and match directly to the real world.
      language.
    - An explicit **short-turn warning** (`✗ SKIP trains ending at mid-route
      stops`) plus a 1-line calm recovery note if the doors already closed.
+8. **Console Readers Against Other/Passing Trains on the Same Track:** Seeing
+   a fast express, non-stop train (e.g., airport express/Skyliner), or
+   different service roll past or stop on the same track causes panic. Whenever
+   express/non-stop or mixed services share a track or platform, add a calm,
+   reassuring cue: *"OTHER TRAINS PASS OR SHARE THIS TRACK — NORMAL! STAY
+   CALM & WAIT FOR YOUR SIGN."*
+9. **Flag Same-Direction Dual-Platform Exceptions:** Passengers naturally
+   assume two sides of a platform = two opposite directions. **Terminus and
+   airport stations** (e.g., Narita T1 Tracks 2 & 3, SFO BART) break this rule:
+   **both platforms depart in the SAME direction** and trains alternate tracks.
+   Whenever this exception applies, state it explicitly so the reader isn't
+   disoriented (*"BOTH TRACKS GO THE SAME WAY — CHECK OVERHEAD BOARD FOR WHICH
+   SIDE BOARDS NEXT"*).
 
 ## Standard Page Architecture
 
