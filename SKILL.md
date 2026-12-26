@@ -41,16 +41,23 @@ page** and match directly to the real world.
    the output filename (`_v2`, `_v3`, etc.) so viewers never show a cached old
    file, and render per-page PNG previews to visually inspect every page before
    delivering.
-7. **Always Verify Final Destination (Avoid Short-Turn Traps):** Same platform
-   + same line color + right direction does **not** guarantee the train reaches
-   the user's stop. Many subway/rail lines run **short-turn trains** that
-   terminate halfway. Every boarding step MUST call out:
+7. **Always Verify Final Destination & Give a "Stay On vs. Wait" Rule for
+   Short-Turn Trains:** Same platform + same line color + right direction does
+   **not** guarantee the train reaches the user's stop. Many subway/rail lines
+   run **short-turn trains** that terminate halfway — and **they do NOT always
+   alternate 1-for-1** (two or more short-turns can depart back-to-back during
+   evening/peak schedules). Every boarding step MUST call out:
    - The **exact destination / terminus** in **English + local script +
      universal station code** (e.g., `MUST SAY: UENO / 上野 / KS01`) — station
      codes stay readable even when overhead LCD screens cycle to another
      language.
-   - An explicit **short-turn warning** (`✗ SKIP trains ending at mid-route
-     stops`) plus a 1-line calm recovery note if the doors already closed.
+   - **Check the next 2–3 departures on the overhead board** (not just the
+     train in front of you) + a clear **"STAY ON vs. WAIT" rule**:
+     - If a direct train departs in ≤ 10 min → wait for it.
+     - If the next 2+ trains are short-turns (or the direct train is 15+ min
+       away) → **just board the short-turn!** It goes the right direction for
+       zero extra fare; ride to its last stop (everyone exits — impossible to
+       miss) and step across the platform onto a frequent full-route train.
 8. **Console Readers Against Other/Passing Trains on the Same Track:** Seeing
    a fast express, non-stop train (e.g., airport express/Skyliner), or
    different service roll past or stop on the same track causes panic. Whenever

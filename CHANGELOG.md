@@ -4,6 +4,19 @@ All notable changes to **wayfinder-docs** are documented here following Semantic
 
 ---
 
+## [1.4.0] — 2026-12-26
+
+### Features
+- **Back-to-Back Short-Turn Warning & "STAY ON vs. WAIT" Decision Rule (Rule 7):** Explicitly warns that short-turn trains do **not** always alternate 1-for-1 with full-route trains (2+ short-turns can depart back-to-back during evening/peak schedules). Guides now instruct readers to check the **next 2–3 departures** on the overhead board and apply a simple rule: wait if a direct train leaves within ≤ 10 min, otherwise **board the short-turn** (zero extra fare, ride to its last stop where everyone exits, and step across onto a frequent full-route train).
+
+### Improvements
+- **Pre-Delivery Accessibility Checklist:** Updated [`references/design-system.md`](./references/design-system.md) to verify back-to-back short-turn coverage and the STAY ON vs. WAIT rule.
+
+### Fixes
+- Fixed a real-world boarding trap where getting off a short-turn train expecting the next train to alternate to a full-route train led directly onto a second back-to-back short-turn train.
+
+---
+
 ## [1.3.0] — 2026-12-26
 
 ### Features

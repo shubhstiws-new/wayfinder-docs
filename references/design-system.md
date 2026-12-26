@@ -127,8 +127,9 @@ Always embed crisp inline SVGs (`class="ico"`, `width: 1.05em; height: 1.05em; v
       label, or `✓`/`✗` icon.
 - [ ] **Short-turn & terminus check:** Every boarding page states the exact
       final destination in English + local script + **station code** (legible
-      even when in-car LCDs cycle languages) and flags short-turn trains on the
-      same platform.
+      even when in-car LCDs cycle languages), warns that **short-turn trains
+      can run back-to-back** (don't assume 1-for-1 alternating), and gives a
+      clear **STAY ON vs. WAIT** rule based on the next 2–3 departures.
 - [ ] **Passing/shared-track reassurance:** If express, non-stop, or other
       services pass through or share the same track, include a calm 1-line note
       normalizing it so the reader does not panic.
