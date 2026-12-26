@@ -92,6 +92,19 @@ page** and match directly to the real world.
     - Explicitly state the **station-number direction** (*"NUMBERS COUNT DOWN:
       KS42 → KS29 → KS02"* or *"NUMBERS COUNT UP: JY07 → JY20"*) and note that
       Local/Rapid trains stop at more stations than Limited Express trains.
+12. **Visual Transfer Bridges for Every Platform / Gate Swap (Never Jump
+    Straight to the Next Platform!):** A platform change or operator transfer
+    is the single highest-stress moment for a first-time rider. **Never skip
+    from "exit Train A" straight to "board Platform B."** For every transfer,
+    include a photo-backed step-by-step bridge showing:
+    - **Off-platform movement:** Exact floor change (up/down, elevator
+      location) and overhead sign color/text to follow.
+    - **Gate action:** Real photo of the **Transfer Gate** (distinct from the
+      street Exit Gate) with explicit tap instructions (*tap once at transfer
+      gate* vs. *tap out here, walk, tap in there*).
+    - **Concourse-to-platform path:** Overhead signs/platform numbers passed
+      along the corridor and the exact stairs/elevator down or up to the target
+      platform.
 
 ## Standard Page Architecture
 

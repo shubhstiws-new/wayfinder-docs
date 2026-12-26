@@ -4,6 +4,19 @@ All notable changes to **wayfinder-docs** are documented here following Semantic
 
 ---
 
+## [1.6.0] — 2026-12-26
+
+### Features
+- **Visual Transfer Bridges for Every Platform / Gate Swap (Rule 12):** Prohibits jumping directly from "exit Train A" to "board Platform B." Every transfer now requires a photo-backed step-by-step bridge covering: (1) off-platform floor change & sign color to follow, (2) exact transfer gate photo vs. street exit gate with tap instructions (tap once vs. tap out + tap in), and (3) concourse-to-platform signs and elevator/stairs to the next track.
+
+### Improvements
+- **Pre-Delivery Accessibility Checklist:** Added a visual transfer-bridge verification check to [`references/design-system.md`](./references/design-system.md).
+
+### Fixes
+- Fixed a critical real-world navigation gap during multi-operator transfers (e.g., Keisei `KS02 Nippori` → JR Transfer Gate → JR Yamanote Platform 11) where jumping straight to the destination platform left riders unsure how to navigate between gates and concourses.
+
+---
+
 ## [1.5.0] — 2026-12-26
 
 ### Features

@@ -145,6 +145,10 @@ Always embed crisp inline SVGs (`class="ico"`, `width: 1.05em; height: 1.05em; v
       stops with a plain solid line as if adjacent. Label skipped segments with
       the exact stop count (e.g., `┄ 11 stops ┄`) and state whether station
       numbers count **up** or **down** (noting Local/Rapid vs. Express stops).
+- [ ] **Visual transfer bridges:** Every platform change or gate swap includes
+      step-by-step photos and cues for leaving the arrival platform, tapping
+      the exact transfer gate (vs. street exit), and following concourse signs
+      to the next platform.
 - [ ] **Real-world photo accuracy:** Every photo visually inspected; zero
       mismatched stock images or blocked signs.
 - [ ] **Zero overflow:** `render_wayfinder.py --check-overflow` passes cleanly.
