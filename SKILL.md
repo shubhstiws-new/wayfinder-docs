@@ -64,6 +64,17 @@ page** and match directly to the real world.
    Whenever this exception applies, state it explicitly so the reader isn't
    disoriented (*"BOTH TRACKS GO THE SAME WAY — CHECK OVERHEAD BOARD FOR WHICH
    SIDE BOARDS NEXT"*).
+10. **Include Inside-the-Train & Overhead Door-Screen Verification Photos:**
+    Confidence shouldn't stop at the platform. Whenever real photos are
+    available, include:
+    - **An interior photo of the vehicle** (seats, colors, handrails, commuter
+      bench vs. reserved seating) so readers feel 100% confident they boarded
+      the right train/service.
+    - **An overhead door-screen / LCD photo** annotated with what the screen
+      **SHOULD** show (line color bar, final terminus + universal station code,
+      next stop confirming direction, and your target exit appearing on the
+      route strip) vs. what signals a **short-turn trap** (route strip ending
+      before your exit stop, even when cycling through non-English languages).
 
 ## Standard Page Architecture
 

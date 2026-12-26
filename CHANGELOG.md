@@ -4,6 +4,20 @@ All notable changes to **wayfinder-docs** are documented here following Semantic
 
 ---
 
+## [1.3.0] — 2026-12-26
+
+### Features
+- **Inside-the-Train Interior Photo Verification (Rule 10):** Recommends embedding a real photo of the vehicle's interior (seat style/color, handrails, commuter bench vs. reserved seating) so readers get instant post-boarding confidence that they entered the right train/service.
+- **Overhead Door-Screen / LCD Visual Guide (Rule 10):** Recommends annotated photos of the in-car overhead LCD/LED display showing exactly what the screen **SHOULD** display (line color bar, final terminus + universal station code, next stop, and target stop on the route strip) vs. how to spot a mid-route **short-turn trap** even while the screen cycles through non-English languages.
+
+### Improvements
+- **Pre-Delivery Accessibility Checklist:** Added an inside-the-train & overhead door-screen verification check to [`references/design-system.md`](./references/design-system.md).
+
+### Fixes
+- Closed the post-boarding uncertainty gap where passengers already inside the car couldn't visually confirm from interior cues or the overhead route-map screen whether their train went all the way to their transfer/exit stop.
+
+---
+
 ## [1.2.0] — 2026-12-26
 
 ### Features

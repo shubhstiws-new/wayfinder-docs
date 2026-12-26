@@ -136,6 +136,10 @@ Always embed crisp inline SVGs (`class="ico"`, `width: 1.05em; height: 1.05em; v
       where both platform sides depart in the same direction (e.g., Narita T1
       Tracks 2 & 3, SFO BART), explicitly state this exception to prevent
       directional disorientation.
+- [ ] **Inside-the-train & door-screen check:** Where available, include an
+      interior vehicle photo and an annotated overhead LCD/route-map photo
+      showing what the screen **should** look like (line color, terminus code,
+      target stop visible on the strip) vs. a mid-route short-turn screen.
 - [ ] **Real-world photo accuracy:** Every photo visually inspected; zero
       mismatched stock images or blocked signs.
 - [ ] **Zero overflow:** `render_wayfinder.py --check-overflow` passes cleanly.
