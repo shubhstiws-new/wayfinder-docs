@@ -1,0 +1,28 @@
+# Changelog
+
+All notable changes to **wayfinder-docs** are documented here following Semantic Versioning (`MAJOR.MINOR.PATCH`).
+
+---
+
+## [1.1.0] — 2026-12-26
+
+### Features
+- **Short-Turn Train & Terminus Verification Rule:** Every boarding step now requires calling out the exact final destination in **English + local script + universal station code** (e.g., `UENO / 上野 / KS01`) so travelers can verify the train even when overhead LCD screens cycle through non-English languages.
+- **Same-Platform Short-Turn Warnings & Recovery:** Added explicit `✗ SKIP` callouts for mid-route short-turn trains sharing the same platform and line color, plus a 1-line calm recovery instruction if the doors already closed.
+
+### Improvements
+- **All-Directions Scope:** Broadened skill trigger metadata, instructions, and examples beyond airport arrivals to cover subways, commuter trains, buses, transit transfers, walking routes, campuses, venues, and everyday step-by-step guides.
+- **Pre-Delivery Accessibility Checklist:** Added a mandatory short-turn & universal station-code verification check to [`references/design-system.md`](./references/design-system.md).
+
+### Fixes
+- Fixed a real-world transit ambiguity where matching platform number and line color alone could still lead a traveler onto a short-turn rapid train terminating before their transfer stop.
+
+---
+
+## [1.0.0] — 2026-12-26
+
+### Features
+- Initial release of **`wayfinder-docs`** skill (`SKILL.md`).
+- **WCAG AAA Design System (`references/design-system.md`):** High-contrast color tokens (≥ 7:1), triple-encoded accessibility (Color + Shape/Badge + Number/Symbol), typography scale (`14pt–28pt`), and crisp inline SVG icon set.
+- **Reusable Starter Template (`references/starter-template.html`):** 3-page layout covering 5-second overview KPIs, annotated real-world photo + YES/NO decision split + stop progress bar, and walk strip + large-print Point-and-Show cards.
+- **Playwright Renderer (`scripts/render_wayfinder.py`):** Renders self-contained HTML to print-exact Letter/A4 PDFs, 2× DPI per-page PNG previews, and automated `--check-overflow` validation.
