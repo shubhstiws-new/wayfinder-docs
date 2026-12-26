@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Wayfinder Guide — Starter Template</title>
+<style>
+  @page { size: 8.5in 11in; margin: 0; }
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    -webkit-print-color-adjust: exact !important;
+    print-color-adjust: exact !important;
+  }
+  body {
+    font-family: "Inter", "Segoe UI", "Noto Sans CJK JP", "Noto Sans CJK KR", "Noto Sans", sans-serif;
+    color: #090d16;
+    background: #ffffff;
+  }
+  .ico {
+    width: 1.05em;
+    height: 1.05em;
+    vertical-align: -0.18em;
+    display: inline-block;
+  }
+  .page {
+    width: 8.5in;
+    height: 11in;
+    padding: 0.4in 0.42in 0.36in 0.42in;
+    position: relative;
+    overflow: hidden;
+    page-break-after: always;
+    break-after: page;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    background: #ffffff;
+  }
+  .page:last-child { page-break-after: auto; break-after: auto; }
+
+  /* WCAG AAA High-Contrast Palette */
+  .c-navy { background: #0b1e3b; color: #ffffff; }
+  .c-blue { background: #0052a3; color: #ffffff; }
+  .c-green { background: #15803d; color: #ffffff; }
+  .c-lime { background: #3f6212; color: #ffffff; }
+  .c-teal { background: #0f766e; color: #ffffff; }
+  .c-red { background: #b91c1c; color: #ffffff; }
+  .c-orange { background: #c2410c; color: #ffffff; }
+  .c-yellow { background: #facc15; color: #090d16; }
+
+  /* Step Header */
+  .hdr {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    border-bottom: 4px solid #090d16;
+    padding-bottom: 8px;
+    gap: 12px;
+  }
+  .hdr-left { display: flex; align-items: center; gap: 12px; }
+  .step-num {
+    font-size: 16pt;
+    font-weight: 900;
+    padding: 6px 15px;
+    border-radius: 10px;
+    white-space: nowrap;
+    letter-spacing: 0.5px;
+  }
+  .hdr h1 {
+    font-size: 20pt;
+    font-weight: 900;
+    color: #090d16;
+    letter-spacing: -0.3px;
+  }
+  .hdr-badge {
+    font-size: 12pt;
+    font-weight: 900;
+    background: #e2e8f0;
+    color: #090d16;
+    padding: 6px 13px;
+    border-radius: 10px;
+    white-space: nowrap;
+  }
+
+  /* Photo Frame & Floating Callout Tags */
+  .big-photo {
+    border: 4px solid #090d16;
+    border-radius: 16px;
+    overflow: hidden;
+    position: relative;
+    background: #1e293b;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #cbd5e1;
+    font-size: 14pt;
+    font-weight: 800;
+  }
+  .big-photo.b-blue { border-color: #0052a3; }
+  .big-photo.b-green { border-color: #15803d; }
+  .big-photo.b-teal { border-color: #0f766e; }
+  .big-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  .tag {
+    position: absolute;
+    font-size: 13pt;
+    font-weight: 900;
+    padding: 7px 14px;
+    border-radius: 10px;
+    border: 3px solid #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.55);
+    letter-spacing: 0.3px;
+    white-space: nowrap;
+  }
+  .tag.yellow { background: #facc15; color: #090d16; border-color: #090d16; }
+  .tag.blue { background: #0052a3; color: #ffffff; }
+  .tag.green { background: #15803d; color: #ffffff; }
+  .tag.red { background: #b91c1c; color: #ffffff; }
+  .tag.orange { background: #c2410c; color: #ffffff; }
+  .tag.dark { background: #090d16; color: #ffffff; }
+
+  /* Single-Idea Instruction Banners */
+  .banner {
+    border-radius: 14px;
+    padding: 13px 18px;
+    font-size: 15pt;
+    font-weight: 900;
+    text-align: center;
+    line-height: 1.28;
+    border: 3.5px solid #090d16;
+  }
+  .banner.blue { background: #dbeafe; border-color: #0052a3; color: #0b2559; }
+  .banner.green { background: #dcfce7; border-color: #15803d; color: #052e16; }
+  .banner.red { background: #fee2e2; border-color: #b91c1c; color: #7f1d1d; }
+  .banner.teal { background: #ccfbf1; border-color: #0f766e; color: #042f2e; }
+  .banner.yellow { background: #fef9c3; border-color: #a16207; color: #422006; }
+
+  /* Giant KPI Stat Row */
+  .kpi-row {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+  }
+  .kpi {
+    border: 4px solid #0b1e3b;
+    border-radius: 15px;
+    padding: 14px 12px;
+    text-align: center;
+    background: #f8fafc;
+  }
+  .kpi .k-lbl { font-size: 10.5pt; font-weight: 900; color: #334155; letter-spacing: 0.6px; }
+  .kpi .k-val { font-size: 28pt; font-weight: 900; color: #090d16; margin: 4px 0; line-height: 1.05; }
+  .kpi .k-sub { font-size: 11pt; font-weight: 800; color: #1e293b; }
+
+  /* Numbered Cover Step Cards */
+  .big-step {
+    display: grid;
+    grid-template-columns: 76px 1fr auto;
+    align-items: center;
+    gap: 14px;
+    border-radius: 14px;
+    padding: 13px 18px;
+    color: #ffffff;
+  }
+  .bs-num {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.22);
+    border: 3px solid #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24pt;
+    font-weight: 900;
+  }
+  .bs-main { font-size: 18pt; font-weight: 900; line-height: 1.12; }
+  .bs-sub { font-size: 12pt; font-weight: 700; opacity: 0.96; margin-top: 3px; }
+  .bs-right {
+    font-size: 15pt;
+    font-weight: 900;
+    background: rgba(0, 0, 0, 0.26);
+    padding: 8px 14px;
+    border-radius: 10px;
+    text-align: center;
+    white-space: nowrap;
+  }
+
+  /* Stop / Milestone Progress Bar */
+  .stopbar {
+    border: 4px solid #0052a3;
+    border-radius: 15px;
+    padding: 14px 16px;
+    background: #f8fafc;
+  }
+  .stops {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    position: relative;
+    margin-top: 6px;
+  }
+  .stops::before {
+    content: "";
+    position: absolute;
+    top: 13px;
+    left: 28px;
+    right: 28px;
+    height: 7px;
+    background: #0052a3;
+    z-index: 0;
+  }
+  .st { position: relative; z-index: 1; text-align: center; flex: 1; }
+  .dot {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    background: #ffffff;
+    border: 5px solid #0052a3;
+    margin: 0 auto 6px auto;
+  }
+  .st.goal .dot {
+    background: #15803d;
+    border-color: #052e16;
+    width: 34px;
+    height: 34px;
+    margin-top: -3px;
+  }
+  .st.bad .dot { background: #fee2e2; border-color: #b91c1c; }
+  .st .sc { font-size: 11.5pt; font-weight: 900; color: #090d16; }
+  .st.goal .sc { font-size: 13pt; color: #15803d; }
+  .st.bad .sc { color: #b91c1c; }
+  .st .sn { font-size: 10.5pt; font-weight: 800; color: #334155; margin-top: 1px; }
+
+  /* Grid & Walk Flow Helpers */
+  .g2 { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .walk-strip {
+    display: grid;
+    grid-template-columns: 1fr 24px 1fr 24px 1fr 24px 1fr;
+    align-items: center;
+  }
+  .wbox { border-radius: 12px; padding: 11px 8px; text-align: center; color: #ffffff; }
+  .wbox .wt { font-size: 12.5pt; font-weight: 900; }
+  .wbox .ws { font-size: 10pt; font-weight: 700; margin-top: 2px; }
+  .warr { text-align: center; font-size: 20pt; font-weight: 900; color: #090d16; }
+
+  /* Point-and-Show Help Cards */
+  .jcard {
+    border: 4px solid #0b1e3b;
+    border-radius: 14px;
+    padding: 13px 16px;
+    background: #f8fafc;
+  }
+  .jcard.teal { border-color: #0f766e; background: #f0fdfa; }
+  .jcard .jk { font-size: 10pt; font-weight: 900; color: #0052a3; letter-spacing: 0.5px; margin-bottom: 4px; }
+  .jcard.teal .jk { color: #0f766e; }
+  .jcard .local { font-size: 17pt; font-weight: 900; color: #090d16; line-height: 1.28; }
+  .jcard .en { font-size: 11pt; font-weight: 800; color: #334155; margin-top: 4px; }
+
+  .ftr {
+    margin-top: auto;
+    padding-top: 8px;
+    border-top: 2.5px solid #cbd5e1;
+    display: flex;
+    justify-content: space-between;
+    font-size: 10.5pt;
+    font-weight: 900;
+    color: #475569;
+  }
+</style>
+</head>
+<body>
+
+<!-- PAGE 1: 5-SECOND OVERVIEW -->
+<div class="page">
+  <div class="c-navy" style="border-radius:16px;padding:18px 22px;display:flex;justify-content:space-between;align-items:center;">
+    <div>
+      <div style="font-size:23pt;font-weight:900;letter-spacing:-0.3px;">START &rarr; DESTINATION</div>
+      <div style="font-size:12pt;font-weight:800;color:#bae6fd;margin-top:3px;">EASY PICTURE GUIDE &bull; ACCESSIBLE WAYFINDING FORMAT</div>
+    </div>
+    <div class="c-teal" style="border:3px solid #fff;border-radius:12px;padding:9px 15px;text-align:center;">
+      <div style="font-size:14pt;font-weight:900;">QUICK</div>
+      <div style="font-size:10.5pt;font-weight:800;">5-SEC SCAN</div>
+    </div>
+  </div>
+
+  <div class="kpi-row">
+    <div class="kpi" style="border-color:#15803d;background:#f0fdf4;">
+      <div class="k-lbl">TOTAL COST</div>
+      <div class="k-val" style="color:#15803d;">$10</div>
+      <div class="k-sub">TAP CARD ONLY</div>
+    </div>
+    <div class="kpi" style="border-color:#b45309;background:#fffbeb;">
+      <div class="k-lbl">PREP NEEDED</div>
+      <div class="k-val" style="color:#b45309;">2 MIN</div>
+      <div class="k-sub">TOP UP FIRST</div>
+    </div>
+    <div class="kpi" style="border-color:#0052a3;background:#eff6ff;">
+      <div class="k-lbl">TOTAL TIME</div>
+      <div class="k-val" style="color:#0052a3;">45 MIN</div>
+      <div class="k-sub">1 EASY TRANSFER</div>
+    </div>
+  </div>
+
+  <div class="big-step c-navy">
+    <div class="bs-num">1</div>
+    <div>
+      <div class="bs-main">PREPARE &rarr; GO TO LEVEL B1</div>
+      <div class="bs-sub">Follow blue transit signs &bull; Take the elevator</div>
+    </div>
+    <div class="bs-right">5 MIN</div>
+  </div>
+
+  <div class="big-step c-blue">
+    <div class="bs-num">2</div>
+    <div>
+      <div class="bs-main">BOARD BLUE LINE (TRACK 2)</div>
+      <div class="bs-sub">Bound for CENTRAL &bull; <strong>EXIT: JUNCTION</strong></div>
+    </div>
+    <div class="bs-right">25 MIN</div>
+  </div>
+
+  <div class="big-step c-teal">
+    <div class="bs-num">3</div>
+    <div>
+      <div class="bs-main">EXIT NORTH GATE &rarr; 5-MIN WALK</div>
+      <div class="bs-sub">Look for landmark sign &rarr; Lobby on 4F</div>
+    </div>
+    <div class="bs-right">15 MIN</div>
+  </div>
+
+  <div class="banner green" style="font-size:13.5pt;">
+    ELEVATORS AT EVERY STOP &nbsp;&bull;&nbsp; WIDE LUGGAGE GATES AVAILABLE
+  </div>
+
+  <div class="ftr">
+    <span>FLIP PAGE BY PAGE AS YOU GO!</span>
+    <span>PAGE 1 OF 3</span>
+  </div>
+</div>
+
+<!-- PAGE 2: ANNOTATED PHOTO + DECISION SPLIT -->
+<div class="page">
+  <div class="hdr">
+    <div class="hdr-left">
+      <span class="step-num c-blue">STEP 1</span>
+      <h1>MATCH THIS SIGN &rarr; TRACK 2</h1>
+    </div>
+    <div class="hdr-badge">LEVEL B1</div>
+  </div>
+
+  <div class="big-photo b-blue" style="height:4.3in;">
+    <span>[ REPLACE WITH VERIFIED REAL-WORLD PHOTO ]</span>
+    <div class="tag yellow" style="top:14px;left:14px;font-size:14pt;">&#10003; WALK UNDER BLUE SIGN &darr;</div>
+    <div class="tag red" style="bottom:14px;right:14px;font-size:13.5pt;">&#10007; SKIP RED EXPRESS GATE!</div>
+  </div>
+
+  <div class="g2">
+    <div class="banner green" style="text-align:left;font-size:13pt;padding:11px 14px;">
+      &#10003; <strong>YES: TRACK 2 (BLUE)</strong><br>
+      &rarr; FOR <strong>CENTRAL STATION</strong><br>
+      &rarr; NEXT STOP: <strong>STOP B</strong>
+    </div>
+    <div class="banner red" style="text-align:left;font-size:13pt;padding:11px 14px;">
+      &#10007; <strong>NO! DO NOT BOARD:</strong><br>
+      &#10007; <strong>TRACK 1</strong> (Opposite Direction)<br>
+      &#10007; <strong>TRACK 4</strong> (Express Surcharge)
+    </div>
+  </div>
+
+  <div class="stopbar">
+    <div style="font-size:13pt;font-weight:900;color:#0052a3;display:flex;justify-content:space-between;margin-bottom:6px;">
+      <span>TRAINS EVERY 10 MIN</span>
+      <span style="color:#15803d;">&#9733; EXIT: STOP D (JUNCTION)</span>
+    </div>
+    <div class="stops">
+      <div class="st"><div class="dot"></div><div class="sc">S01</div><div class="sn">Start</div></div>
+      <div class="st"><div class="dot"></div><div class="sc">S02</div><div class="sn">Next &#10003;</div></div>
+      <div class="st"><div class="dot"></div><div class="sc">S03</div><div class="sn">Midtown</div></div>
+      <div class="st goal"><div class="dot"></div><div class="sc">&#9733; S04</div><div class="sn"><strong>JUNCTION</strong></div></div>
+      <div class="st bad"><div class="dot"></div><div class="sc">&#10007; S05</div><div class="sn">Too Far!</div></div>
+    </div>
+  </div>
+
+  <div class="ftr">
+    <span>BLUE LINE &rarr; GET OFF AT JUNCTION</span>
+    <span>PAGE 2 OF 3</span>
+  </div>
+</div>
+
+<!-- PAGE 3: WALK FLOW + POINT-AND-SHOW CARDS -->
+<div class="page">
+  <div class="hdr">
+    <div class="hdr-left">
+      <span class="step-num c-teal">HELP</span>
+      <h1>ARRIVAL &amp; SHOW-TO-STAFF CARDS</h1>
+    </div>
+    <div class="hdr-badge">IF TIRED / LOST</div>
+  </div>
+
+  <div class="walk-strip">
+    <div class="wbox c-green"><div class="wt">1. NORTH EXIT</div><div class="ws">Ground Floor</div></div>
+    <div class="warr">&rarr;</div>
+    <div class="wbox c-navy"><div class="wt">2. CROSSWALK</div><div class="ws">Go Straight</div></div>
+    <div class="warr">&rarr;</div>
+    <div class="wbox c-blue"><div class="wt">3. LANDMARK</div><div class="ws">Corner Shop</div></div>
+    <div class="warr">&rarr;</div>
+    <div class="wbox c-teal"><div class="wt">4. LOBBY 4F</div><div class="ws">Back Elevator</div></div>
+  </div>
+
+  <div style="font-size:14pt;font-weight:900;color:#0b1e3b;margin-top:4px;">
+    JUST SHOW YOUR PHONE SCREEN TO ANY STAFF MEMBER OR DRIVER:
+  </div>
+
+  <div class="jcard">
+    <div class="jk">1. FINDING THE RIGHT PLATFORM</div>
+    <div class="local">[Insert bold local-language question here]</div>
+    <div class="en">Where is the Blue Line platform (Track 2) for Central Station?</div>
+  </div>
+
+  <div class="jcard">
+    <div class="jk">2. FINDING AN ELEVATOR</div>
+    <div class="local">[Insert bold local-language elevator phrase here]</div>
+    <div class="en">Where is the elevator?</div>
+  </div>
+
+  <div class="jcard teal">
+    <div class="jk">3. DESTINATION / TAXI CARD</div>
+    <div class="local">[Insert bold destination name &amp; street address in local script]</div>
+    <div class="en"><strong>Street Address &bull; Landmark Note &bull; Phone Number</strong></div>
+  </div>
+
+  <div class="ftr">
+    <span>SAVE OFFLINE ON YOUR PHONE BEFORE DEPARTURE</span>
+    <span>PAGE 3 OF 3</span>
+  </div>
+</div>
+
+</body>
+</html>

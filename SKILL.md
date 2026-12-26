@@ -1,0 +1,132 @@
+---
+name: wayfinder-docs
+description: >-
+  Creates ultra-accessible, picture-first, low-text PDF guides and visual
+  walkthroughs modeled on airport wayfinding signage (WCAG AAA contrast, giant
+  bold/caps cues, verified real-world photos with on-image callouts, inline SVG
+  icons, and zero walls of text). Use when the user asks for an easy-to-read
+  visual guide, transit/airport/travel directions with real photos, kid- or
+  elder-friendly instructions, low-cognitive-load SOPs, or high-accessibility
+  annotated PDF documentation.
+---
+
+# Wayfinder Docs — Accessible Picture-First Visual Guides
+
+Build print-ready and phone-friendly visual guides that anyone — a 12-year-old,
+an elderly traveler, or a jet-lagged commuter — can scan in **5 seconds per
+page** and match directly to the real world.
+
+## Core Design Rules (Non-Negotiable)
+
+1. **Picture-First, Minimal Text:** Every step page centers on **1–2 large
+   real-world photos** (occupying 55–75% of the page) with high-contrast
+   floating callout tags. Cut prose aggressively; replace paragraphs with
+   **3–7 word bold/ALL-CAPS action phrases**.
+2. **Triple-Encoded Accessibility (WCAG AAA):** Never rely on color alone.
+   Encode every critical cue using **Color + Shape/Badge + Number/Symbol**
+   (e.g., `✓ RIGHT = 11 (GREEN)` vs. `✗ LEFT = 12 (NO!)`). Target ≥ 7:1 text
+   contrast.
+3. **One Clear Job Per Page:** Fixed US Letter (`8.5in × 11in`, or A4) pages
+   with `overflow: hidden` so nothing awkwardly spills across page breaks.
+4. **Crisp Inline SVG Icons:** Use clean inline SVG icons instead of relying on
+   system emoji fonts (which render inconsistently in headless PDF engines).
+5. **Real-World Photo Verification:** Always **visually inspect every fetched
+   photo** before embedding it. Reject stock photos, wrong trains/entrances,
+   watermarks, or cropped signs. Set `object-position` explicitly when signs
+   sit near the top or bottom edge of a photo.
+6. **Versioned Deliverables & Visual Previews:** When iterating, always bump
+   the output filename (`_v2`, `_v3`, etc.) so viewers never show a cached old
+   file, and render per-page PNG previews to visually inspect every page before
+   delivering.
+
+## Standard Page Architecture
+
+Structure guides using these four reusable page archetypes (see
+[references/design-system.md](./references/design-system.md) and
+[references/starter-template.html](./references/starter-template.html)):
+
+1. **Page 1 — "The Whole Flow in 5 Seconds" (Cover Summary):**
+   - Dark navy header bar with title + key badge (time/date/goal).
+   - **3 giant KPI boxes** (e.g., Total Cost, Prep/Balance, Total Time).
+   - **3–5 numbered color-coded horizontal step cards** summarizing the entire
+     journey at a glance.
+   - Single reassurance footer banner (accessibility, luggage/elevators, or key
+     safety note).
+2. **Middle Pages — Visual Step Pages (1 Major Action Per Page):**
+   - Bold top step header (`STEP N` colored pill + giant ALL-CAPS verb title +
+     short context badge).
+   - **1–2 huge bordered real-world photos** (`3in–5in` tall) with positioned
+     high-contrast on-photo tags (`.tag.yellow`, `.tag.green`, `.tag.red`,
+     `.tag.blue`).
+   - One single-idea `.banner` OR a visual `.stopbar` (station/milestone
+     progress line) OR a `.walk-strip` (4-block arrow flow) OR a side-by-side
+     **YES (`✓`) vs. NO (`✗`)** split box for error-prone decisions.
+3. **Final Page — Backups & Giant "Point-and-Show" Cards:**
+   - 1–2 simple fallback options (visual photo + 2-line rule).
+   - **Large-print Point-and-Show cards** (17pt+ bold local-language text with
+     plain English translation below) so the reader can simply hold up their
+     phone screen to staff, drivers, or helpers without speaking.
+
+## Step-by-Step Workflow
+
+### 1. Gather Facts & Constraints
+- Collect exact verified details first (names, platform/room numbers, fees,
+  accessibility needs such as elevators/wide gates/heavy luggage, local scripts
+  for signage).
+- Identify the **top 2–3 confusion traps** (e.g., wrong direction platform,
+  hidden entrance, double-tap gate) — these MUST become explicit `✓ YES` / `✗ NO`
+  annotated photos.
+
+### 2. Source & Visually Verify Real Photos
+- Fetch high-resolution, real-world photos matching what the user will actually
+  see (e.g., Wikimedia Commons for transit stations, trains, signs, and
+  landmarks; official venue photos for street-level entrances).
+- **Mandatory QA:** Inspect every downloaded image before embedding to confirm:
+  - It depicts the exact line, vehicle, gate, or storefront (not a similar
+    express train or interior lounge).
+  - Key signage is legible and won't be covered by `.tag` overlays.
+- Base64-encode local images into the HTML (`data:image/jpeg;base64,...`) so the
+  HTML is 100% self-contained and renders reliably offline in Playwright.
+
+### 3. Build the Self-Contained HTML
+- Start from [references/starter-template.html](./references/starter-template.html)
+  and follow the tokens and rules in
+  [references/design-system.md](./references/design-system.md).
+- Keep body/callout font sizes large:
+  - Page titles: `20pt–23pt` (`font-weight: 900`)
+  - KPI values: `26pt–28pt`
+  - Primary banners & photo tags: `13pt–16pt`
+  - Supporting labels: `10.5pt–12.5pt` minimum (never tiny 8pt footnotes)
+- Ensure CJK / non-Latin fallback fonts (e.g., `Noto Sans CJK JP`,
+  `Noto Sans CJK KR`, `Noto Sans`) are declared in `font-family` when using
+  local scripts.
+
+### 4. Render PDF + Per-Page PNG Previews
+Run the bundled renderer script (requires Python 3 + `playwright` with Chromium):
+
+```bash
+python3 scripts/render_wayfinder.py \
+  --html guide.html \
+  --pdf My_Guide_v1.pdf \
+  --preview-dir ./previews \
+  --format Letter
+```
+
+Options:
+- `--format Letter` (default) or `--format A4`
+- `--preview-dir <dir>` renders `page_1.png`, `page_2.png`, ... at crisp 2× DPI
+- `--check-overflow` verifies that no `.page` container overflows its fixed
+  height and exits non-zero if any content is clipped
+
+### 5. Mandatory Visual QA Pass
+Before sharing the guide with the user:
+1. Check `--check-overflow` output to ensure zero vertical clipping.
+2. **Visually inspect every rendered `page_N.png`** to verify:
+   - No `.tag` covers critical real-world text in a photo (adjust tag corner or
+     `object-position` if needed).
+   - No Japanese/Korean/local characters render as missing boxes (`□`).
+   - Every page passes the **5-second squint test**: clear visual hierarchy,
+     generous breathing room, and zero walls of text.
+3. Share both the versioned PDF and a scannable page-by-page preview (e.g., an
+   image carousel) so the user can review immediately without hunting for a
+   downloaded file.
