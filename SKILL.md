@@ -41,6 +41,16 @@ page** and match directly to the real world.
    the output filename (`_v2`, `_v3`, etc.) so viewers never show a cached old
    file, and render per-page PNG previews to visually inspect every page before
    delivering.
+7. **Always Verify Final Destination (Avoid Short-Turn Traps):** Same platform
+   + same line color + right direction does **not** guarantee the train reaches
+   the user's stop. Many subway/rail lines run **short-turn trains** that
+   terminate halfway. Every boarding step MUST call out:
+   - The **exact destination / terminus** in **English + local script +
+     universal station code** (e.g., `MUST SAY: UENO / 上野 / KS01`) — station
+     codes stay readable even when overhead LCD screens cycle to another
+     language.
+   - An explicit **short-turn warning** (`✗ SKIP trains ending at mid-route
+     stops`) plus a 1-line calm recovery note if the doors already closed.
 
 ## Standard Page Architecture
 
@@ -75,10 +85,11 @@ Structure guides using these four reusable page archetypes (see
 ### 1. Gather Facts & Constraints
 - Collect exact verified details first (names, platform/room numbers, fees,
   accessibility needs such as elevators/wide gates/heavy luggage, local scripts
-  for signage).
-- Identify the **top 2–3 confusion traps** (e.g., wrong direction platform,
-  hidden entrance, double-tap gate) — these MUST become explicit `✓ YES` / `✗ NO`
-  annotated photos.
+  and **universal station/line codes** for signage).
+- Identify the **top 2–3 confusion traps** (e.g., **short-turn trains on the
+  same platform that end early**, wrong direction platform, express vs. local
+  surcharge, hidden entrance, double-tap gate) — these MUST become explicit
+  `✓ YES` / `✗ NO` annotated photos or callouts.
 
 ### 2. Source & Visually Verify Real Photos
 - Fetch high-resolution, real-world photos matching what the user will actually

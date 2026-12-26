@@ -125,6 +125,10 @@ Always embed crisp inline SVGs (`class="ico"`, `width: 1.05em; height: 1.05em; v
 - [ ] **Word count per page:** Can a tired reader absorb the page in ≤ 5 seconds?
 - [ ] **No color-only instructions:** Every color cue also states a number,
       label, or `✓`/`✗` icon.
+- [ ] **Short-turn & terminus check:** Every boarding page states the exact
+      final destination in English + local script + **station code** (legible
+      even when in-car LCDs cycle languages) and flags short-turn trains on the
+      same platform.
 - [ ] **Real-world photo accuracy:** Every photo visually inspected; zero
       mismatched stock images or blocked signs.
 - [ ] **Zero overflow:** `render_wayfinder.py --check-overflow` passes cleanly.
