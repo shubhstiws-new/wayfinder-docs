@@ -1,8 +1,8 @@
 # Wayfinder Docs
 
-**An Agent Skill for creating ultra-accessible, picture-first, low-text PDF guides modeled on airport wayfinding signage.**
+**An Agent Skill for creating ultra-accessible, picture-first, low-text PDF guides for any real-world directions — subways, trains, buses, transfers, walking routes, airports, campuses, and everyday walkthroughs.**
 
-Designed for travelers, kids, older adults, or anyone who needs to match a document directly to the real world in **5 seconds per page** — with zero walls of text.
+Designed for commuters, travelers, kids, older adults, or anyone who needs to match a document directly to real-world signs, platforms, exits, and landmarks in **5 seconds per page** — with zero walls of text.
 
 ---
 
@@ -42,11 +42,11 @@ Clone or copy this folder into your workspace or global skills directory:
 ```bash
 # Project-level skill
 mkdir -p .agents/skills
-git clone https://github.com/<your-username>/wayfinder-docs.git .agents/skills/wayfinder-docs
+git clone https://github.com/shubhstiws-new/wayfinder-docs.git .agents/skills/wayfinder-docs
 
 # Or global skill (available across all workspaces)
 mkdir -p ~/.gemini/config/skills
-git clone https://github.com/<your-username>/wayfinder-docs.git ~/.gemini/config/skills/wayfinder-docs
+git clone https://github.com/shubhstiws-new/wayfinder-docs.git ~/.gemini/config/skills/wayfinder-docs
 ```
 
 ### Dependencies for Rendering PDFs
@@ -71,9 +71,10 @@ python3 scripts/render_wayfinder.py \
 
 ## Example Prompts
 
-- *"Using `wayfinder-docs`, create a visual train guide from Haneda Airport to Shinjuku with real photos of the platforms and signs."*
-- *"Turn these Wi-Fi router setup instructions into a `wayfinder-docs` PDF my grandparents can follow easily."*
-- *"Make a `wayfinder-docs` museum arrival and parking guide with giant bold directions and show-to-staff cards."*
+- *"Using `wayfinder-docs`, create a visual subway transfer guide from Penn Station to Brooklyn with real photos of the platforms, exits, and line colors."*
+- *"Make a `wayfinder-docs` commuter rail + bus guide from Kyoto Station to Arashiyama with giant bold directions and show-to-staff cards."*
+- *"Turn these hospital campus & parking directions into a `wayfinder-docs` PDF an older parent can scan easily on their phone."*
+- *"Create a `wayfinder-docs` walking & metro guide from my hotel to the conference center using elevator-first routes."*
 
 ---
 

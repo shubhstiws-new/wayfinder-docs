@@ -2,18 +2,21 @@
 name: wayfinder-docs
 description: >-
   Creates ultra-accessible, picture-first, low-text PDF guides and visual
-  walkthroughs modeled on airport wayfinding signage (WCAG AAA contrast, giant
-  bold/caps cues, verified real-world photos with on-image callouts, inline SVG
-  icons, and zero walls of text). Use when the user asks for an easy-to-read
-  visual guide, transit/airport/travel directions with real photos, kid- or
-  elder-friendly instructions, low-cognitive-load SOPs, or high-accessibility
+  walkthroughs for any real-world directions — subway, train, bus, transit
+  transfers, walking routes, airports, campuses, venues, or everyday step-by-step
+  instructions (WCAG AAA contrast, giant bold/caps cues, verified real-world
+  photos with on-image callouts, inline SVG icons, and zero walls of text). Use
+  whenever the user wants easy-to-follow visual directions, transit/subway/train
+  guides with real photos, kid- or elder-friendly walkthroughs, or low-cognitive-load
   annotated PDF documentation.
 ---
 
 # Wayfinder Docs — Accessible Picture-First Visual Guides
 
-Build print-ready and phone-friendly visual guides that anyone — a 12-year-old,
-an elderly traveler, or a jet-lagged commuter — can scan in **5 seconds per
+Build print-ready and phone-friendly visual guides for **any real-world
+directions or step-by-step journey** — subway transfers, commuter trains, buses,
+walking routes, airports, hospitals, campuses, or venue check-ins — that anyone
+(a 12-year-old, an older adult, or a tired traveler) can scan in **5 seconds per
 page** and match directly to the real world.
 
 ## Core Design Rules (Non-Negotiable)
