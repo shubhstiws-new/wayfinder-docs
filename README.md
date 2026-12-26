@@ -1,10 +1,10 @@
-# Wayfinder Docs (`v1.4.0`)
+# Wayfinder Docs (`v1.5.0`)
 
 **An Agent Skill for creating ultra-accessible, picture-first, low-text PDF guides for any real-world directions — subways, trains, buses, transfers, walking routes, airports, campuses, and everyday walkthroughs.**
 
 Designed for commuters, travelers, kids, older adults, or anyone who needs to match a document directly to real-world signs, platforms, exits, and landmarks in **5 seconds per page** — with zero walls of text.
 
-> See [CHANGELOG.md](./CHANGELOG.md) for full release notes (`1.4.0`).
+> See [CHANGELOG.md](./CHANGELOG.md) for full release notes (`1.5.0`).
 
 ---
 

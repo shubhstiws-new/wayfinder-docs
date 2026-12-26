@@ -82,6 +82,16 @@ page** and match directly to the real world.
       next stop confirming direction, and your target exit appearing on the
       route strip) vs. what signals a **short-turn trap** (route strip ending
       before your exit stop, even when cycling through non-English languages).
+11. **Honest Stop Bars & Station-Number Countdown (Never Hide Intermediate
+    Stops!):** First-time riders read a solid `O — O — O` stop bar literally as
+    consecutive stops — and panic when the train makes unlisted stops in
+    between. Whenever a stop bar summarizes milestones instead of every stop:
+    - **Never connect non-consecutive stops with a plain solid line.** Use a
+      **dashed/dotted gap labeled with the exact intermediate stop count**
+      (e.g., `KS41 ┄┄ 11 STOPS (KS40–KS30) ┄┄ KS29`).
+    - Explicitly state the **station-number direction** (*"NUMBERS COUNT DOWN:
+      KS42 → KS29 → KS02"* or *"NUMBERS COUNT UP: JY07 → JY20"*) and note that
+      Local/Rapid trains stop at more stations than Limited Express trains.
 
 ## Standard Page Architecture
 

@@ -141,6 +141,10 @@ Always embed crisp inline SVGs (`class="ico"`, `width: 1.05em; height: 1.05em; v
       interior vehicle photo and an annotated overhead LCD/route-map photo
       showing what the screen **should** look like (line color, terminus code,
       target stop visible on the strip) vs. a mid-route short-turn screen.
+- [ ] **Honest stop bars & number countdown:** Never connect non-consecutive
+      stops with a plain solid line as if adjacent. Label skipped segments with
+      the exact stop count (e.g., `┄ 11 stops ┄`) and state whether station
+      numbers count **up** or **down** (noting Local/Rapid vs. Express stops).
 - [ ] **Real-world photo accuracy:** Every photo visually inspected; zero
       mismatched stock images or blocked signs.
 - [ ] **Zero overflow:** `render_wayfinder.py --check-overflow` passes cleanly.

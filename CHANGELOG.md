@@ -4,6 +4,19 @@ All notable changes to **wayfinder-docs** are documented here following Semantic
 
 ---
 
+## [1.5.0] — 2026-12-26
+
+### Features
+- **Honest Stop Bars & Station-Number Countdown (Rule 11):** Prohibits drawing a plain solid line between non-consecutive milestone stops (which misleads first-time riders into thinking stops are adjacent). Stop bars must now use a **dashed/dotted gap labeled with the exact intermediate stop count** (e.g., `KS41 ┄┄ 11 STOPS (KS40–KS30) ┄┄ KS29`) and explicitly state whether station numbers **count UP or DOWN** (plus noting that Local/Rapid trains stop at more stations than Limited Express).
+
+### Improvements
+- **Pre-Delivery Accessibility Checklist:** Added an honest stop-bar & number-countdown verification check to [`references/design-system.md`](./references/design-system.md).
+
+### Fixes
+- Fixed a real-world navigation mismatch where an abbreviated milestone stop bar made a 12-stop segment look like only 1–2 stops, causing confusion when passing unlisted intermediate stations (`KS39`, `KS38`, etc.).
+
+---
+
 ## [1.4.0] — 2026-12-26
 
 ### Features
