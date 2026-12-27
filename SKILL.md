@@ -169,6 +169,21 @@ page** and match directly to the real world.
     question right on **Step 1** (e.g., `JR山手線の改札はどこですか？` — *Where
     is the JR Yamanote Line ticket gate?*) so a stuck traveler can show their
     screen immediately without flipping to the back.
+19. **Always Include a Real-World Satellite Route Overview Map (Never Pure
+    Abstract Diagrams):** Following step-by-step instructions blindly makes
+    travelers lose their sense of direction. Every Wayfinder guide MUST include
+    a **real-world satellite overview map** (stitched offline from real imagery
+    such as Esri World Imagery tiles and embedded as a base64 PNG so it loads
+    reliably offline with zero external CDN/CSP blocks):
+    - **Real terrain & city anchors:** Show recognizable physical geography
+      (mountains, rivers, bays, parks, urban grid) + a clear **N/E/S/W compass
+      rose** so readers immediately understand where they are heading.
+    - **WCAG AAA route overlay:** Use **numbered badges (`★`, `1`–`N`)**,
+      high-contrast colored route lines with **dark halos**, and **directional
+      arrowheads** showing outbound vs. return movement.
+    - **Dedicated header & legend bars:** Keep the top title bar and bottom
+      line/transfer legend bar outside the map terrain so zero labels collide
+      with the route.
 
 ## Standard Page Architecture
 

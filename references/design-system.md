@@ -167,6 +167,11 @@ inside `.banner` and `.tag` so readers immediately see they are tappable on mobi
       station has active construction/scaffolding where Google Maps pins drift,
       anchor on unchanging overhead signs, and place a bold local-script
       *"Where is the gate?"* card directly on Step 1.
+- [ ] **Real-world satellite overview map:** Include an offline stitched
+      satellite route map (e.g., Esri World Imagery PNG embedded as base64)
+      with real terrain/water anchors, N/E/S/W compass rose, numbered badges
+      (`★`, `1`–`N`), dark-halo directional arrows, and dedicated top header +
+      bottom legend bars.
 - [ ] **No color-only instructions:** Every color cue also states a number,
       label, or `✓`/`✗` icon.
 - [ ] **Short-turn & terminus check:** Every boarding page states the exact

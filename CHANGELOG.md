@@ -4,6 +4,16 @@ All notable changes to **wayfinder-docs** are documented here following Semantic
 
 ---
 
+## [1.9.0] — 2026-12-27
+
+### Features
+- **Real-World Satellite Route Overview Map (Rule 19):** Every Wayfinder guide now requires an offline stitched real-world satellite overview map (e.g., Esri World Imagery PNG embedded as base64 — zero CDN/CSP loading failures) featuring real terrain/water anchors, N/E/S/W compass rose, triple-encoded numbered badges (`★`, `1`–`N`), dark-halo directional arrows, and dedicated top header + bottom legend bars.
+
+### Improvements
+- **Pre-Delivery Accessibility Checklist:** Added a satellite overview map verification check to [`references/design-system.md`](./references/design-system.md).
+
+---
+
 ## [1.8.0] — 2026-12-27
 
 ### Features
