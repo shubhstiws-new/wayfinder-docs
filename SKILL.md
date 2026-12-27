@@ -142,6 +142,33 @@ page** and match directly to the real world.
         street exit)"`, OR
       - **Outside-gate swap:** `"TAP OUT at Gate A, walk 2 min indoors/outside
         following [Color/Sign], and TAP IN at Gate B"`.
+16. **Describe What the Eye Sees Before Proper Names + "Back-to / Facing"
+    Anchors:** Travelers rarely know what a local proper noun looks like (e.g.,
+    "Hachiko Statue" means nothing unless you already know Hachiko is a small
+    bronze dog).
+    - **Visual description first:** Describe **color, shape, size, and
+      material** *before* the name — e.g., *"small bronze dog statue on a stone
+      base (called Hachiko)"* instead of *"Hachiko Statue."*
+    - **"Back-to / Facing" final-turn anchor:** For the last 30–50 meters,
+      anchor the turn to something huge and unmistakable (*"Put the giant
+      crosswalk and TV screens behind your back → walk straight forward 20 steps
+      under the covered roof"*).
+17. **Active Construction Warnings, Drifting Map Pins & "Final 50 Meters"
+    Check:** Major stations (e.g., Shibuya, Shinjuku) constantly shift
+    temporary walls and detours, causing Google Maps pins to point at an old
+    doorway or the middle of the building.
+    - **Flag construction zones explicitly:** Warn readers to expect white
+      temporary walls/scaffolding and to **trust the unchanging overhead line
+      code & sign** (e.g., glowing green `JR` + `JY`) over the blue map dot.
+    - **Prefer recent photos** showing current scaffolding/temporary overhangs
+      when available, and where practical use a **3-shot "Final 50 Meters"
+      strip**: (1) street/crosswalk view, (2) exact doorway/overhang, (3) first
+      sign seen inside the gate.
+18. **Put a "Stuck at the Entrance" Card Right on Step 1:** Don't bury local
+    help phrases solely on the last page. Include a compact, bold local-script
+    question right on **Step 1** (e.g., `JR山手線の改札はどこですか？` — *Where
+    is the JR Yamanote Line ticket gate?*) so a stuck traveler can show their
+    screen immediately without flipping to the back.
 
 ## Standard Page Architecture
 

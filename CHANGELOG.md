@@ -4,6 +4,18 @@ All notable changes to **wayfinder-docs** are documented here following Semantic
 
 ---
 
+## [1.8.0] — 2026-12-27
+
+### Features
+- **Visual Descriptions Before Proper Names & "Back-to / Facing" Anchors (Rule 16):** Describe color, shape, size, and material before naming a local landmark (e.g., *"small bronze dog statue on a stone base (called Hachiko)"*), and anchor the final 30–50 meters using *"put [big landmark] behind your back → walk straight forward"* cues.
+- **Active Construction Warnings & "Final 50 Meters" Check (Rule 17):** Explicitly warn about temporary walls/scaffolding where Google Maps pins drift, instruct readers to trust unchanging overhead signs/codes over the blue dot, and prefer recent photos or a 3-shot street → doorway → first-sign strip.
+- **Step-1 "Stuck at the Entrance" Card (Rule 18):** Place a compact, bold local-script *"Where is the ticket gate?"* phrase right on Step 1 so travelers don't have to flip to the final page when stuck outside.
+
+### Fixes
+- Fixed real-world confusion reported live at Shibuya Station (05:00 AM) where proper-noun-only instructions (*"Hachiko Statue"*) and construction-shifted entrances caused the final 30 meters not to match the Google Maps pin.
+
+---
+
 ## [1.7.0] — 2026-12-27
 
 ### Features

@@ -159,6 +159,14 @@ inside `.banner` and `.tag` so readers immediately see they are tappable on mobi
 - [ ] **Explicit gate action at every transfer:** Clearly states **STAY INSIDE
       GATES (do NOT tap out)** vs. **Tap ONCE at Transfer Gate** vs. **TAP OUT,
       walk [X min] indoors/outside, and TAP IN**.
+- [ ] **Visual-first descriptions & "back-to / facing" anchors:** Describe
+      color, shape, size, and material *before* local proper names (e.g., *"small
+      bronze dog statue on a stone base"*), and anchor the last 30–50m with a
+      clear back-to/facing landmark cue.
+- [ ] **Construction & pin-drift check + Step-1 entrance card:** Warn when a
+      station has active construction/scaffolding where Google Maps pins drift,
+      anchor on unchanging overhead signs, and place a bold local-script
+      *"Where is the gate?"* card directly on Step 1.
 - [ ] **No color-only instructions:** Every color cue also states a number,
       label, or `✓`/`✗` icon.
 - [ ] **Short-turn & terminus check:** Every boarding page states the exact
