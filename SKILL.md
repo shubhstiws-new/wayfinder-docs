@@ -1,16 +1,7 @@
 ---
 name: wayfinder-docs
-description: >-
-  Creates ultra-accessible, picture-first, low-text PDF guides and visual
-  walkthroughs for any real-world directions — subway, train, bus, transit
-  transfers, walking routes, airports, campuses, venues, or everyday step-by-step
-  instructions (WCAG AAA contrast, giant bold/caps cues, verified real-world
-  photos with on-image callouts, inline SVG icons, and zero walls of text). Use
-  whenever the user wants easy-to-follow visual directions, transit/subway/train
-  guides with real photos, kid- or elder-friendly walkthroughs, or low-cognitive-load
-  annotated PDF documentation.
+description: Creates ultra-accessible, picture-first, low-text PDF guides and visual walkthroughs for any real-world directions — subway, train, bus, transit transfers, walking routes, airports, campuses, venues, or everyday step-by-step instructions (WCAG AAA contrast, giant bold/caps cues, verified real-world photos with on-image callouts, inline SVG icons, and zero walls of text). Use whenever the user wants easy-to-follow visual directions, transit/subway/train guides with real photos, kid- or elder-friendly walkthroughs, or low-cognitive-load annotated PDF documentation.
 ---
-
 # Wayfinder Docs — Accessible Picture-First Visual Guides
 
 Build print-ready and phone-friendly visual guides for **any real-world
@@ -21,14 +12,16 @@ page** and match directly to the real world.
 
 ## Core Design Rules (Non-Negotiable)
 
-1. **Picture-First, Minimal Text:** Every step page centers on **1–2 large
-   real-world photos** (occupying 55–75% of the page) with high-contrast
-   floating callout tags. Cut prose aggressively; replace paragraphs with
-   **3–7 word bold/ALL-CAPS action phrases**.
+1. **Picture-First, Short Human Language (Never Cryptic Shorthand):** Every
+   step page centers on **1–2 large real-world photos** (occupying 55–75% of
+   the page) with high-contrast floating callout tags. Cut prose aggressively,
+   but keep phrases **warm, plain-English, and human-readable** — never
+   compress text into unreadable telegram abbreviations (`6m south`, `TRK 1`,
+   `ARR`, `3 XFER`).
 2. **Triple-Encoded Accessibility (WCAG AAA):** Never rely on color alone.
    Encode every critical cue using **Color + Shape/Badge + Number/Symbol**
-   (e.g., `✓ RIGHT = 11 (GREEN)` vs. `✗ LEFT = 12 (NO!)`). Target ≥ 7:1 text
-   contrast.
+   (e.g., `✓ RIGHT = PLATFORM 11 (GREEN)` vs. `✗ LEFT = PLATFORM 12 (NO!)`).
+   Target ≥ 7:1 text contrast.
 3. **One Clear Job Per Page:** Fixed US Letter (`8.5in × 11in`, or A4) pages
    with `overflow: hidden` so nothing awkwardly spills across page breaks.
 4. **Crisp Inline SVG Icons:** Use clean inline SVG icons instead of relying on
@@ -69,8 +62,8 @@ page** and match directly to the real world.
    airport stations** (e.g., Narita T1 Tracks 2 & 3, SFO BART) break this rule:
    **both platforms depart in the SAME direction** and trains alternate tracks.
    Whenever this exception applies, state it explicitly so the reader isn't
-   disoriented (*"BOTH TRACKS GO THE SAME WAY — CHECK OVERHEAD BOARD FOR WHICH
-   SIDE BOARDS NEXT"*).
+   disoriented (*"BOTH PLATFORMS GO THE SAME WAY — CHECK OVERHEAD BOARD FOR
+   WHICH SIDE BOARDS NEXT"*).
 10. **Include Inside-the-Train & Overhead Door-Screen Verification Photos:**
     Confidence shouldn't stop at the platform. Whenever real photos are
     available, include:
@@ -105,10 +98,54 @@ page** and match directly to the real world.
     - **Concourse-to-platform path:** Overhead signs/platform numbers passed
       along the corridor and the exact stairs/elevator down or up to the target
       platform.
+13. **Human Language Only — Zero Robotic Shorthand or Naked Compass Guesswork:**
+    Write like a calm friend walking beside the traveler, not a dispatch code:
+    - **Ban cryptic abbreviations:** Write `"6 min"` (not `6m`), `"Platform 1"`
+      (not `TRK 1` or `P1`), `"Arrives 07:25"` (not `ARR 07:25`), `"Transfer"`
+      (not `XFER`), `"2 hrs 20 min"` (not `2h20m`).
+    - **Ban naked compass directions as primary navigation:** Never tell someone
+      stepping out of a hotel or station to *"walk 6m south to Gate X"* —
+      real people rarely know which way is south. Anchor every walk to
+      **visible landmarks + plain turns** (*"walk downhill past Shibuya MODI,
+      cross toward the Hachiko Statue, enter the green gate 20 steps behind
+      it"*).
+    - **Actionable bullets over dense prose:** For companion Markdown / Google
+      Docs (and multi-item boxes in the PDF), use short chronological action
+      bullets (*Walk + Map Link → Enter/Transfer Gate → Board Line/Platform →
+      Get Off*) instead of long narrative paragraphs.
+14. **Clickable Google Maps Walking Link on Every Street Walk:** Never leave a
+    street-level walk without a tap-to-navigate map link. For every outdoor
+    walk (hotel → first station gate, exit → shop/café/trailhead, final exit →
+    hotel):
+    - Embed a live clickable walking URL
+      (`https://www.google.com/maps/dir/?api=1&origin=...&destination=...&travelmode=walking`)
+      directly inside the PDF banner/tag (styled with a clear underline so phone
+      readers immediately recognize it is tappable) and in any companion doc.
+    - Pin the **exact station entrance or adjacent street landmark** (e.g.,
+      `"Hachiko Statue"` right outside JR Hachiko Gate) rather than a vague
+      station polygon or city block.
+15. **Explicit "Four-Part Train Signage" + "Inside vs. Outside Gate" Rule on
+    Every Transit Leg:** Never assume the reader knows how to spot the right
+    train or whether two lines share a fare zone.
+    - Every boarding step MUST explicitly name all **4 overhead-sign cues**:
+      1. **Line Name + Color** (e.g., `JR Yamanote Line — Light Green (JY)`),
+      2. **Service / Train Type** (`Local` / `Rapid` / `Express` / `Limited
+         Express` + local script like `普通` / `快速` / `急行`),
+      3. **Exact Heading / Direction on overhead signs** (English + local
+         script, e.g., `Heading toward "Shinjuku / Ikebukuro" (新宿・池袋方面)`),
+      4. **Platform Number** (e.g., `Platform 1 (1番線)`).
+    - Every transfer MUST state explicitly in plain English what happens at the
+      ticket gates:
+      - **Stay inside:** `"STAY INSIDE THE TICKET GATES (do NOT tap your card
+        out)"`, OR
+      - **Transfer gate:** `"Tap your card ONCE at the Transfer Gate (skip the
+        street exit)"`, OR
+      - **Outside-gate swap:** `"TAP OUT at Gate A, walk 2 min indoors/outside
+        following [Color/Sign], and TAP IN at Gate B"`.
 
 ## Standard Page Architecture
 
-Structure guides using these four reusable page archetypes (see
+Structure guides using these reusable archetypes (see
 [references/design-system.md](./references/design-system.md) and
 [references/starter-template.html](./references/starter-template.html)):
 
@@ -134,16 +171,37 @@ Structure guides using these four reusable page archetypes (see
      plain English translation below) so the reader can simply hold up their
      phone screen to staff, drivers, or helpers without speaking.
 
+## Companion Text Guides (Markdown / Google Docs)
+
+When producing a text guide alongside a Wayfinder PDF, follow the exact same
+human-language bullet pattern instead of dense paragraphs or terse shorthand:
+
+- **Walk (~6 min):** `[Open Walking Map]` + plain landmark cue (*"walk downhill
+  past Shibuya MODI, cross toward Hachiko Statue, enter the green gate 20 steps
+  behind it"* — never *"walk 6m south"*).
+- **Gate / Transfer:** State explicitly whether to **stay inside the ticket
+  gates (do not tap out)**, **tap once at a Transfer Gate**, or **tap out, walk
+  [X min] indoors/outside following [Sign/Color], and tap back in**.
+- **Board:** **Line Name + Color · Local / Rapid / Express · Platform # ·
+  Heading toward "[Overhead Sign Text]" (Local Script)**.
+- **Get off:** **Stop Name (Station Code) · Exact Exit Name**.
+
 ## Step-by-Step Workflow
 
 ### 1. Gather Facts & Constraints
-- Collect exact verified details first (names, platform/room numbers, fees,
-  accessibility needs such as elevators/wide gates/heavy luggage, local scripts
-  and **universal station/line codes** for signage).
+- Collect exact verified details first: line names + colors, **service type**
+  (`Local` / `Rapid` / `Express`), **exact overhead-sign headings** (English +
+  local script), **platform numbers**, exact gate/transfer rules (inside vs.
+  outside ticket gates), fees, accessibility needs (elevators/wide gates/heavy
+  luggage), and **universal station/line codes**.
+- Prepare a **Google Maps walking URL**
+  (`https://www.google.com/maps/dir/?api=1&origin=...&destination=...&travelmode=walking`)
+  pinned to the exact entrance or adjacent street landmark for every outdoor
+  walking segment.
 - Identify the **top 2–3 confusion traps** (e.g., **short-turn trains on the
   same platform that end early**, wrong direction platform, express vs. local
-  surcharge, hidden entrance, double-tap gate) — these MUST become explicit
-  `✓ YES` / `✗ NO` annotated photos or callouts.
+  skip-stop or surcharge, hidden entrance, double-tap gate) — these MUST become
+  explicit `✓ YES` / `✗ NO` annotated photos or callouts.
 
 ### 2. Source & Visually Verify Real Photos
 - Fetch high-resolution, real-world photos matching what the user will actually
@@ -158,8 +216,11 @@ Structure guides using these four reusable page archetypes (see
 
 ### 3. Build the Self-Contained HTML
 - Start from [references/starter-template.html](./references/starter-template.html)
-  and follow the tokens and rules in
+  and follow the tokens, language guidelines, and rules in
   [references/design-system.md](./references/design-system.md).
+- Style clickable Google Maps walking links inside `.banner` and `.tag` with
+  high-contrast underlines (`text-decoration: underline; text-underline-offset:
+  2px;`) so phone users immediately spot tappable maps.
 - Keep body/callout font sizes large:
   - Page titles: `20pt–23pt` (`font-weight: 900`)
   - KPI values: `26pt–28pt`
@@ -186,15 +247,19 @@ Options:
 - `--check-overflow` verifies that no `.page` container overflows its fixed
   height and exits non-zero if any content is clipped
 
-### 5. Mandatory Visual QA Pass
+### 5. Mandatory Visual & Language QA Pass
 Before sharing the guide with the user:
 1. Check `--check-overflow` output to ensure zero vertical clipping.
 2. **Visually inspect every rendered `page_N.png`** to verify:
-   - No `.tag` covers critical real-world text in a photo (adjust tag corner or
-     `object-position` if needed).
+   - No `.tag` covers critical real-world signage **or overlaps a neighboring
+     `.tag`** (adjust tag corner, width, or `object-position` if needed).
    - No Japanese/Korean/local characters render as missing boxes (`□`).
    - Every page passes the **5-second squint test**: clear visual hierarchy,
      generous breathing room, and zero walls of text.
-3. Share both the versioned PDF and a scannable page-by-page preview (e.g., an
+3. **Human-Language Sanity Check:** Scan every page (and any companion doc) to
+   confirm zero robotic shorthand (`6m south`, `TRK`, `ARR`, `XFER`), clickable
+   Google Maps links on every street walk, all 4 train-signage cues on every
+   boarding step, and explicit inside-gate vs. exit-and-walk transfer rules.
+4. Share both the versioned PDF and a scannable page-by-page preview (e.g., an
    image carousel) so the user can review immediately without hunting for a
    downloaded file.

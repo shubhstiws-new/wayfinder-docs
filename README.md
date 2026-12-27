@@ -1,19 +1,20 @@
-# Wayfinder Docs (`v1.6.0`)
+# Wayfinder Docs (`v1.7.0`)
 
-**An Agent Skill for creating ultra-accessible, picture-first, low-text PDF guides for any real-world directions — subways, trains, buses, transfers, walking routes, airports, campuses, and everyday walkthroughs.**
+**An Agent Skill for creating ultra-accessible, picture-first, plain-English PDF guides for any real-world directions — subways, trains, buses, transfers, walking routes, airports, campuses, and everyday walkthroughs.**
 
-Designed for commuters, travelers, kids, older adults, or anyone who needs to match a document directly to real-world signs, platforms, exits, and landmarks in **5 seconds per page** — with zero walls of text.
+Designed for commuters, travelers, kids, older adults, or anyone who needs to match a document directly to real-world signs, platforms, exits, and landmarks in **5 seconds per page** — in warm human language, with zero walls of text and zero robotic shorthand.
 
-> See [CHANGELOG.md](./CHANGELOG.md) for full release notes (`1.6.0`).
+> See [CHANGELOG.md](./CHANGELOG.md) for full release notes (`1.7.0`).
 
 ---
 
 ## What Makes a Wayfinder Doc?
 
-- **Picture-First, Minimal Text:** 1–2 giant real-world photos per page with high-contrast floating callout tags (`✓ YES` / `✗ NO` / `↓ WALK HERE`).
+- **Picture-First, Human Language (Zero Cryptic Shorthand):** 1–2 giant real-world photos per page with plain-English action cues — never cryptic abbreviations (`6m south`, `TRK 1`, `XFER`) or naked compass directions.
+- **Clickable Google Maps Walking Links & Four-Part Train Signage:** Every outdoor walk includes a tappable walking map pinned to the exact entrance, every train leg names **Line + Color + Local/Rapid/Express + Overhead Heading + Platform #**, and every transfer states **stay inside gates** vs. **tap out & walk**.
 - **WCAG AAA Triple-Encoded Accessibility:** Never relies on color alone — combines **Color + Shape/Badge + Number/Symbol** with ≥ 7:1 contrast and heavy bold/ALL-CAPS headlines (`14pt–28pt`).
 - **5-Second Cover Summary:** Page 1 delivers the whole journey at a glance with 3 giant KPI boxes and 3–5 color-coded numbered step cards.
-- **Error-Proof Decision Splits & Stop Bars:** Side-by-side `✓ YES` vs. `✗ NO` cards for confusing forks, plus visual milestone progress bars that flag the exact exit and overshoot stop.
+- **Error-Proof Decision Splits & Stop Bars:** Side-by-side `✓ YES` vs. `✗ NO` cards for confusing forks, plus honest visual milestone progress bars that flag intermediate stop counts, exact exit, and overshoot stop.
 - **Large-Print Point-and-Show Cards:** Final page includes giant bold local-language cards so you can simply hold up your phone screen to staff or drivers.
 - **Built-In Visual QA Pipeline:** Includes a Playwright renderer that outputs print-exact US Letter / A4 PDFs, 2× DPI PNG page previews, and automated page-overflow detection.
 

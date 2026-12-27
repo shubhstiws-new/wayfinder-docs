@@ -120,9 +120,45 @@ Always embed crisp inline SVGs (`class="ico"`, `width: 1.05em; height: 1.05em; v
 
 ---
 
-## 5. Pre-Delivery Accessibility & Clarity Checklist
+## 5. Human Language & Microcopy Guidelines
+
+Short does **not** mean robotic. Every banner, tag, and companion bullet must
+sound like a calm friend giving real-world cues — never a dispatch console.
+
+| Avoid (Robotic / Cryptic) | Write Instead (Human / Scannable) |
+| :--- | :--- |
+| `WALK 6M SOUTH TO HACHIKO GATE` | `WALK 6 MIN PAST MODI → HACHIKO STATUE → GREEN GATE` + clickable Google Maps link |
+| `TRK 1 • ARR 05:22 • 3 XFER` | `Platform 1 • Arrives 05:22 • 3 Easy Transfers` |
+| `BOARD JY TO SHINJUKU` | `JR Yamanote Line (Light Green JY) • Local • Platform 1 • Heading toward "Shinjuku / Ikebukuro"` |
+| `TRANSFER TO NAMBOKU LINE` | `TAP SUICA OUT at JR Akasaka Gate → walk 2 min indoors following Emerald Green (N) → TAP IN at Metro Gate` |
+| `TRANSFER AT TACHIKAWA` | `STAY INSIDE JR TICKET GATES (do NOT tap out) → walk to Platform 5` |
+
+### Clickable Walking Link Styling
+Style all walking map links (`https://www.google.com/maps/dir/?api=1&origin=...&destination=...&travelmode=walking`)
+inside `.banner` and `.tag` so readers immediately see they are tappable on mobile:
+
+```css
+.banner a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+.tag a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
+```
+
+---
+
+## 6. Pre-Delivery Accessibility & Clarity Checklist
 
 - [ ] **Word count per page:** Can a tired reader absorb the page in ≤ 5 seconds?
+- [ ] **Plain human language:** Zero cryptic abbreviations (`6m`, `TRK`, `ARR`,
+      `XFER`, `P1`) and zero naked compass directions (`walk south`) without a
+      visible landmark cue.
+- [ ] **Clickable walking maps:** Every outdoor street walk includes a live,
+      underlined Google Maps walking link pinned to the exact gate or adjacent
+      landmark (both in the PDF and any companion Markdown/Google Doc).
+- [ ] **Four-part train signage:** Every transit boarding step names **Line +
+      Color**, **Service Type (`Local` / `Rapid` / `Express`)**, **Exact
+      Overhead Heading** (English + local script), and **Platform Number**.
+- [ ] **Explicit gate action at every transfer:** Clearly states **STAY INSIDE
+      GATES (do NOT tap out)** vs. **Tap ONCE at Transfer Gate** vs. **TAP OUT,
+      walk [X min] indoors/outside, and TAP IN**.
 - [ ] **No color-only instructions:** Every color cue also states a number,
       label, or `✓`/`✗` icon.
 - [ ] **Short-turn & terminus check:** Every boarding page states the exact
@@ -149,8 +185,9 @@ Always embed crisp inline SVGs (`class="ico"`, `width: 1.05em; height: 1.05em; v
       step-by-step photos and cues for leaving the arrival platform, tapping
       the exact transfer gate (vs. street exit), and following concourse signs
       to the next platform.
-- [ ] **Real-world photo accuracy:** Every photo visually inspected; zero
-      mismatched stock images or blocked signs.
+- [ ] **Real-world photo accuracy & zero tag collisions:** Every photo visually
+      inspected; zero mismatched stock images, blocked signs, or overlapping
+      `.tag` pills.
 - [ ] **Zero overflow:** `render_wayfinder.py --check-overflow` passes cleanly.
 - [ ] **Offline ready:** Images embedded as base64 data URIs; works offline on
       a phone in airplane mode.

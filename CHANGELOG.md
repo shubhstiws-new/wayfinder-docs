@@ -4,6 +4,22 @@ All notable changes to **wayfinder-docs** are documented here following Semantic
 
 ---
 
+## [1.7.0] — 2026-12-27
+
+### Features
+- **Human Language Guidelines & Zero Cryptic Shorthand (Rule 13):** Bans machine/telegram abbreviations (`6m south`, `TRK 1`, `ARR`, `3 XFER`, `P1`) and naked compass directions as primary navigation. Requires plain everyday words anchored to visible landmarks and turns, plus clean chronological action bullets for companion Markdown/Google Docs instead of verbose prose essays.
+- **Clickable Google Maps Walking Links on Every Street Walk (Rule 14):** Requires a live, underlined `google.com/maps/dir/?api=1&...&travelmode=walking` link pinned to the exact station gate or adjacent street landmark for every outdoor walking leg inside both the PDF and companion text docs.
+- **Explicit "Four-Part Train Signage" + "Inside vs. Outside Gate" Rule (Rule 15):** Every transit leg must explicitly name **Line + Color**, **Service Type** (`Local` / `Rapid` / `Express`), **Exact Overhead-Sign Heading** (English + local script), and **Platform Number** — and every transfer must explicitly state whether to **stay inside the ticket gates (do not tap out)**, **tap once at a Transfer Gate**, or **tap out, walk [X min] indoors/outside, and tap back in**.
+
+### Improvements
+- **Design System & Microcopy Reference:** Added Section 5 (*Human Language & Microcopy Guidelines* with a Robotic vs. Human comparison table and clickable link CSS) and updated the Pre-Delivery Checklist in [`references/design-system.md`](./references/design-system.md) (including checking for overlapping `.tag` pills).
+- **Starter Template:** Updated [`references/starter-template.html`](./references/starter-template.html) with tappable underlined link styles and human-language boarding/gate/walking examples.
+
+### Fixes
+- Fixed real-world usability friction where terse abbreviations (`walk 6m south`, `TRK 1`, `XFER`), missing walking map links, and omitted train types/overhead-sign headings made directions feel robotic and left travelers guessing which way to walk or whether to exit the ticket gates.
+
+---
+
 ## [1.6.0] — 2026-12-26
 
 ### Features
